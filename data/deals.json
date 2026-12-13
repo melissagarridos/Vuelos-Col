@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:52:23.562009+00:00",
+  "updated_at": "2026-12-13T02:29:19.633955+00:00",
   "origins": [
     "BAQ",
     "CTG",
@@ -10,13 +10,13 @@
       "origin": "BAQ",
       "destination": "MDE",
       "scope": "national",
-      "price": 169982.0,
+      "price": 180609.0,
       "currency": "COP",
       "departure_date": "2026-12-22",
       "airline": "JA",
       "transfers": 0,
-      "discount_pct": 32.0,
-      "link": "https://www.aviasales.com/search/BAQ2212MDE1?t=JA17979772201797982020000080BAQMDE_30093d9d5ed5a76b8852c03bd190c095_3983&search_date=12122026&expected_price_uuid=01a26808-02bd-8031-6ff0-eceec2f45130&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jvnCOSnnKJzxNWBMzuTcBg&expected_price_source=share&expected_price_currency=cop&expected_price=169982",
+      "discount_pct": 27.8,
+      "link": "https://www.aviasales.com/search/BAQ2212MDE1?t=JA17979772201797982020000080BAQMDE_30093d9d5ed5a76b8852c03bd190c095_4232&search_date=12122026&expected_price_uuid=01a26a78-b12e-8030-6e61-d9f8981b38aa&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jvnCOSnnKJzxNWBMzuTcBg&expected_price_source=share&expected_price_currency=cop&expected_price=180609",
       "source": "aviasales"
     },
     {
@@ -62,13 +62,13 @@
       "origin": "BAQ",
       "destination": "CLO",
       "scope": "national",
-      "price": 240151.0,
+      "price": 240346.0,
       "currency": "COP",
-      "departure_date": "2026-12-15",
+      "departure_date": "2026-12-16",
       "airline": "AV",
       "transfers": 1,
       "discount_pct": 14.2,
-      "link": "https://www.aviasales.com/search/BAQ1512CLO1?t=AV17973723001797400500000470BAQBOGCLO_5d0f78d558a8430675910e064bfd478c_5752&search_date=05122026&expected_price_uuid=01a24889-df05-8030-eed3-57e21ebe33e0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YTk1rjRTfToslNtw54z7Yg&expected_price_source=share&expected_price_currency=cop&expected_price=240151",
+      "link": "https://www.aviasales.com/search/BAQ1612CLO1?t=AV17973987001797414600000265BAQMDECLO_2220f30753ed68ef3e37e9372b85f119_5727&search_date=06122026&expected_price_uuid=01a24daf-73cb-8031-2651-20385f009f58&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sLyin2N1dw0c0awcCWv5-w&expected_price_source=share&expected_price_currency=cop&expected_price=240346",
       "source": "aviasales"
     },
     {
@@ -82,19 +82,6 @@
       "transfers": 3,
       "discount_pct": 10.3,
       "link": "https://www.aviasales.com/search/BAQ1206BCN1?t=OR18128007001812902400001275BAQMDECURAMSBCN_da71df0afeb6d1469146962c0779ad50_63374&search_date=09122026&expected_price_uuid=01a25b95-6f0f-8031-6b51-6e1d0660d3a1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3EoNv6QqwNCGvdrbtGsDvQ&expected_price_source=share&expected_price_currency=cop&expected_price=2689782",
-      "source": "aviasales"
-    },
-    {
-      "origin": "BAQ",
-      "destination": "PEI",
-      "scope": "national",
-      "price": 254096.0,
-      "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "LA",
-      "transfers": 1,
-      "discount_pct": 9.3,
-      "link": "https://www.aviasales.com/search/BAQ1512PEI1?t=LA17973186001797334200000260BAQBOGPEI_72eb47f2b652ac57b421bd94b6d0e478_6086&search_date=05122026&expected_price_uuid=01a24750-10bb-8031-6f20-e057c66d7097&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OXuH_QK4Ycr1RNprELoyrg&expected_price_source=share&expected_price_currency=cop&expected_price=254096",
       "source": "aviasales"
     },
     {
@@ -138,6 +125,19 @@
     },
     {
       "origin": "BAQ",
+      "destination": "PEI",
+      "scope": "national",
+      "price": 341786.0,
+      "currency": "COP",
+      "departure_date": "2026-12-27",
+      "airline": "LA",
+      "transfers": 1,
+      "discount_pct": 0.0,
+      "link": "https://www.aviasales.com/search/BAQ2712PEI1?t=LA17983458001798363500000295BAQBOGPEI_2eb6c8aca0ac2c43361263f901b4c16b_8092&search_date=09122026&expected_price_uuid=01a25892-d02c-8040-23bc-3c15be86ccda&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WRKPL06feWphHQ6bu2siOQ&expected_price_source=share&expected_price_currency=cop&expected_price=341786",
+      "source": "aviasales"
+    },
+    {
+      "origin": "BAQ",
       "destination": "BGA",
       "scope": "national",
       "price": 354110.0,
@@ -147,19 +147,6 @@
       "transfers": 1,
       "discount_pct": 0.0,
       "link": "https://www.aviasales.com/search/BAQ2312BGA1?t=LA17980539001798092300000640BAQBOGBGA_07e535e0de94aa57356eacb8e163a92e_8399&search_date=08122026&expected_price_uuid=01a2565c-325f-8030-e0a1-58ac393c0360&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=654ohKd2wKOXLZJn32lU1w&expected_price_source=share&expected_price_currency=cop&expected_price=354110",
-      "source": "aviasales"
-    },
-    {
-      "origin": "BAQ",
-      "destination": "CUC",
-      "scope": "national",
-      "price": 488584.0,
-      "currency": "COP",
-      "departure_date": "2026-12-29",
-      "airline": "LA",
-      "transfers": 2,
-      "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/BAQ2912CUC1?t=LA17985417001798577700000600BAQMDEBOGCUC_5c4aeda45c2734b834dbf1c30f628afb_11693&search_date=06122026&expected_price_uuid=01a248be-ac55-8040-2cd6-6f3ef2cb2683&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aes4mwPtZ9-rf9J1n1nBPg&expected_price_source=share&expected_price_currency=cop&expected_price=488584",
       "source": "aviasales"
     },
     {
@@ -192,13 +179,13 @@
       "origin": "BAQ",
       "destination": "PTY",
       "scope": "international",
-      "price": 1117170.0,
+      "price": 1147327.0,
       "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "AV",
-      "transfers": 1,
+      "departure_date": "2026-12-22",
+      "airline": "CM",
+      "transfers": 0,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/BAQ1512PTY1?t=AV17973519001797384000000535BAQBOGPTY_32a362c82b0d2a964e89bb23da3f104f_26758&search_date=05122026&expected_price_uuid=01a24811-893c-8031-26c0-857aeed3065f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=je_U2hzZhMCNiRERcRmWMA&expected_price_source=share&expected_price_currency=cop&expected_price=1117170",
+      "link": "https://www.aviasales.com/search/BAQ2212PTY1?t=CM17979470401797952140000085BAQPTY_67a0160a7a9fcafce0923952fd6a2fbb_26884&search_date=12122026&expected_price_uuid=01a26bf4-421c-8031-6d4c-b561aeba1e79&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jZVBJofUIamFpLW-wxbmoA&expected_price_source=share&expected_price_currency=cop&expected_price=1147327",
       "source": "aviasales"
     },
     {
@@ -218,13 +205,13 @@
       "origin": "BOG",
       "destination": "MDE",
       "scope": "national",
-      "price": 74061.0,
+      "price": 70844.0,
       "currency": "COP",
       "departure_date": "2027-02-10",
       "airline": "JA",
       "transfers": 0,
-      "discount_pct": 67.1,
-      "link": "https://www.aviasales.com/search/BOG1002MDE1?t=JA18022368001802241120000072BOGMDE_6c2db80c20e1aefbffcfdf9518ed67f5_1733&search_date=10122026&expected_price_uuid=01a2611a-7cc8-8040-67a8-dd833c03e625&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yRHQ-0d76oxCFYclMltT5g&expected_price_source=share&expected_price_currency=cop&expected_price=74061",
+      "discount_pct": 68.5,
+      "link": "https://www.aviasales.com/search/BOG1002MDE1?t=JA18022791001802283420000072BOGMDE_ca2b0f800c9aecb1bdeddb7ea4ace4e4_1660&search_date=12122026&expected_price_uuid=01a26b73-8b2b-8040-2389-2660544db2f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZZ_bn67Wb153sxK76hqj6w&expected_price_source=share&expected_price_currency=cop&expected_price=70844",
       "source": "aviasales"
     },
     {
@@ -268,6 +255,32 @@
     },
     {
       "origin": "BOG",
+      "destination": "FLL",
+      "scope": "international",
+      "price": 514513.0,
+      "currency": "COP",
+      "departure_date": "2027-02-21",
+      "airline": "LA",
+      "transfers": 2,
+      "discount_pct": 32.7,
+      "link": "https://www.aviasales.com/search/BOG2102FLL1?t=LA18031854001803257100001195BOGLIMATLFLL_cbfcc7996e79933d69950d7bfdd85034_12056&search_date=12122026&expected_price_uuid=01a26b0c-69d4-8040-6b20-c3d9db49a3e8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8oKA-jm4fJ-_mK8XUTIo3w&expected_price_source=share&expected_price_currency=cop&expected_price=514513",
+      "source": "aviasales"
+    },
+    {
+      "origin": "BOG",
+      "destination": "SCL",
+      "scope": "international",
+      "price": 908805.0,
+      "currency": "COP",
+      "departure_date": "2027-03-15",
+      "airline": "JA",
+      "transfers": 0,
+      "discount_pct": 32.7,
+      "link": "https://www.aviasales.com/search/BOG1503SCL1?t=JA18051270001805155680000358BOGSCL_82eb5589d2bce0a8d52baf00ffb600ff_21295&search_date=12122026&expected_price_uuid=01a26ada-ddaa-8030-67e0-a93a2817c1ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3P8HuUhWiRQz2GmT1h79gw&expected_price_source=share&expected_price_currency=cop&expected_price=908805",
+      "source": "aviasales"
+    },
+    {
+      "origin": "BOG",
       "destination": "EZE",
       "scope": "international",
       "price": 1089891.0,
@@ -277,19 +290,6 @@
       "transfers": 1,
       "discount_pct": 32.7,
       "link": "https://www.aviasales.com/search/BOG0407EZE1?t=DM18147105001814763600000765BOGPUJEZE_45371345397468e0859dba2efc975172_25902&search_date=07122026&expected_price_uuid=01a252cf-8f5a-8040-2e1b-4b367900de48&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t8IZef7AaPx-Khywrq0H4Q&destination_airports=0&expected_price_source=share&expected_price_currency=cop&expected_price=1089891",
-      "source": "aviasales"
-    },
-    {
-      "origin": "BOG",
-      "destination": "SCL",
-      "scope": "international",
-      "price": 928213.0,
-      "currency": "COP",
-      "departure_date": "2026-12-26",
-      "airline": "CM",
-      "transfers": 1,
-      "discount_pct": 31.2,
-      "link": "https://www.aviasales.com/search/BOG2612SCL1?t=CM17983032001798350720000672BOGPTYSCL_94b219399aeeeb867226a7bcc528773c_21608&search_date=11122026&expected_price_uuid=01a263b7-db9e-8040-2d08-4424728b96f3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z06ns4s50dYwBHQ7ytXQ6A&expected_price_source=share&expected_price_currency=cop&expected_price=928213",
       "source": "aviasales"
     },
     {
@@ -385,19 +385,6 @@
     },
     {
       "origin": "BOG",
-      "destination": "CUC",
-      "scope": "national",
-      "price": 219276.0,
-      "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "AV",
-      "transfers": 1,
-      "discount_pct": 18.8,
-      "link": "https://www.aviasales.com/search/BOG1512CUC1?t=AV17973369001797347100000170BOGMDECUC_af75da914688f3d018556e2c412b3ac5_5252&search_date=05122026&expected_price_uuid=01a2478e-a502-8030-e310-48decdc1929d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gc1qbm1GQ3orPBqM6iIPJA&expected_price_source=share&expected_price_currency=cop&expected_price=219276",
-      "source": "aviasales"
-    },
-    {
-      "origin": "BOG",
       "destination": "MIA",
       "scope": "international",
       "price": 687888.0,
@@ -437,6 +424,19 @@
     },
     {
       "origin": "BOG",
+      "destination": "CUC",
+      "scope": "national",
+      "price": 251522.0,
+      "currency": "COP",
+      "departure_date": "2026-12-13",
+      "airline": "AV",
+      "transfers": 0,
+      "discount_pct": 6.8,
+      "link": "https://www.aviasales.com/search/BOG1312CUC1?t=AV17971383001797142800000075BOGCUC_d11adf94d048e5bccae60d2244f8cd0f_5910&search_date=09122026&expected_price_uuid=01a25c05-4335-8040-acaf-1129f817003b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GSNzn1JNz9chTttlwiL7hQ&expected_price_source=share&expected_price_currency=cop&expected_price=251522",
+      "source": "aviasales"
+    },
+    {
+      "origin": "BOG",
       "destination": "LIM",
       "scope": "international",
       "price": 775470.0,
@@ -459,19 +459,6 @@
       "transfers": 0,
       "discount_pct": 0.3,
       "link": "https://www.aviasales.com/search/BOG1802UIO1?t=LA18029448001802951100000105BOGUIO_065669668595f3630b0c65ab9b2da217_16789&search_date=10122026&expected_price_uuid=01a25f9e-67fb-8030-a8e4-9ff5cdef1b66&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W7u4mUTTZ1lIkHsTHBFOJg&expected_price_source=share&expected_price_currency=cop&expected_price=718182",
-      "source": "aviasales"
-    },
-    {
-      "origin": "BOG",
-      "destination": "FLL",
-      "scope": "international",
-      "price": 1386657.0,
-      "currency": "COP",
-      "departure_date": "2027-11-27",
-      "airline": "AV",
-      "transfers": 0,
-      "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/BOG2711FLL1?t=AV18273228001827336900000235BOGFLL_385c17a7690fd6c15af95c9a4b6ca297_32860&search_date=07122026&expected_price_uuid=01a24e79-3ccd-8040-ae6f-eef0c3ebbccb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bpKOPRpB7lTyZAwMqn5fwA&expected_price_source=share&expected_price_currency=cop&expected_price=1386657",
       "source": "aviasales"
     },
     {
@@ -504,13 +491,13 @@
       "origin": "BOG",
       "destination": "PTY",
       "scope": "international",
-      "price": 940761.0,
+      "price": 987971.0,
       "currency": "COP",
       "departure_date": "2026-12-25",
       "airline": "AV",
       "transfers": 0,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/BOG2512PTY1?t=AV17981829001798189800000115BOGPTY_8c5f4d72a15cf149f3f345ead4eb5897_21986&search_date=10122026&expected_price_uuid=01a2601f-018c-8030-aea4-2471cd1c6c50&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I3B3s7tf1LU7ZToMx4jWRg&expected_price_source=share&expected_price_currency=cop&expected_price=940761",
+      "link": "https://www.aviasales.com/search/BOG2512PTY1?t=AV17981829001798189800000115BOGPTY_8c5f4d72a15cf149f3f345ead4eb5897_23150&search_date=12122026&expected_price_uuid=01a26a6c-31ee-8040-2b9a-1ca6753f43aa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I3B3s7tf1LU7ZToMx4jWRg&expected_price_source=share&expected_price_currency=cop&expected_price=987971",
       "source": "aviasales"
     },
     {
@@ -537,6 +524,19 @@
       "transfers": 1,
       "discount_pct": 0.0,
       "link": "https://www.aviasales.com/search/BOG1203CUR1?t=7Z18048351001804858200000325BOGMDECUR_f5d0c68e0655f7637aeacfafc6a75677_23094&search_date=11122026&expected_price_uuid=01a26684-20fb-8030-e7e9-023280f1c244&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8OfhEc9MPNUgCaAODTfEYQ&expected_price_source=share&expected_price_currency=cop&expected_price=988419",
+      "source": "aviasales"
+    },
+    {
+      "origin": "BOG",
+      "destination": "AUA",
+      "scope": "international",
+      "price": 977174.0,
+      "currency": "COP",
+      "departure_date": "2026-12-22",
+      "airline": "P5",
+      "transfers": 0,
+      "discount_pct": 0.0,
+      "link": "https://www.aviasales.com/search/BOG2212AUA1?t=P517979378001797948240000114BOGAUA_ea4a1ca2e6ae4c2fdc3af89c2b81bf99_22897&search_date=12122026&expected_price_uuid=01a26b66-3d7d-8030-e64d-4a620f0d4f19&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fR-60tw8dnmswqMSkXsy9g&expected_price_source=share&expected_price_currency=cop&expected_price=977174",
       "source": "aviasales"
     },
     {
@@ -576,19 +576,6 @@
       "transfers": 1,
       "discount_pct": 45.2,
       "link": "https://www.aviasales.com/search/CTG1912JFK1?t=B617976882001797716040000464CTGFLLJFK_2f5fa34cff873515a96484268d0d23b8_16890&search_date=09122026&expected_price_uuid=01a2584f-ad44-8040-28d1-2d32902c66eb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VxZ03UesKS4hXrruag84yw&destination_airports=0&expected_price_source=share&expected_price_currency=cop&expected_price=712954",
-      "source": "aviasales"
-    },
-    {
-      "origin": "CTG",
-      "destination": "SCL",
-      "scope": "international",
-      "price": 908332.0,
-      "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "LA",
-      "transfers": 2,
-      "discount_pct": 39.4,
-      "link": "https://www.aviasales.com/search/CTG1512SCL1?t=LA17973235801797406200001257CTGADZBOGSCL_b95646ff61b48a3cdf2e52c19c82f4c3_21756&search_date=05122026&expected_price_uuid=01a2474e-88a9-8030-a2ef-37e357359ca9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hRkPKZ4jMp7lO_N3z5Bcog&expected_price_source=share&expected_price_currency=cop&expected_price=908332",
       "source": "aviasales"
     },
     {
@@ -667,6 +654,19 @@
       "transfers": 1,
       "discount_pct": 22.5,
       "link": "https://www.aviasales.com/search/CTG2212PEI1?t=LA17979156001797939000000390CTGBOGPEI_1c240a49531bbe6d69daf9cd2dc81585_5147&search_date=07122026&expected_price_uuid=01a24f23-26bb-8031-21e2-e1eaf5c4dcbd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6Pjx8cuU_4juo3RrwCyiAg&expected_price_source=share&expected_price_currency=cop&expected_price=217117",
+      "source": "aviasales"
+    },
+    {
+      "origin": "CTG",
+      "destination": "SCL",
+      "scope": "international",
+      "price": 1205078.0,
+      "currency": "COP",
+      "departure_date": "2026-12-19",
+      "airline": "P5",
+      "transfers": 1,
+      "discount_pct": 19.7,
+      "link": "https://www.aviasales.com/search/CTG1912SCL1?t=JA17977188601797815580001492CTGMDESCL_1b5563f6c8cbccd9d9fea9aef4a23434_28531&search_date=09122026&expected_price_uuid=01a258a0-459f-8030-2d7e-acac7e2f87ce&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WPzYW5KHhzcRLg8S9I2ZQQ&expected_price_source=share&expected_price_currency=cop&expected_price=1205078",
       "source": "aviasales"
     },
     {
@@ -777,65 +777,52 @@
       "origin": "CTG",
       "destination": "SMR",
       "scope": "national",
-      "price": 320021.0,
+      "price": 451664.0,
       "currency": "COP",
-      "departure_date": "2026-12-15",
+      "departure_date": "2026-12-17",
       "airline": "LA",
       "transfers": 1,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/CTG1512SMR1?t=LA17973378001797363900000435CTGBOGSMR_5724485c8588fb9ee7dec16dde754006_7665&search_date=05122026&expected_price_uuid=01a2474f-8579-8030-eebc-706b418f6dde&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gIcyx3Wt5x3ElUVxDDqUDw&expected_price_source=share&expected_price_currency=cop&expected_price=320021",
+      "link": "https://www.aviasales.com/search/CTG1712SMR1?t=LA17975220001797540900000315CTGBOGSMR_d7f8f896bca528f7f7d98ec35fec716b_10704&search_date=07122026&expected_price_uuid=01a24eea-89bb-8031-2bdd-ac97b34dda45&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gmHv3IENOx8GqKtIRiBmag&expected_price_source=share&expected_price_currency=cop&expected_price=451664",
       "source": "aviasales"
     },
     {
       "origin": "CTG",
       "destination": "CUC",
       "scope": "national",
-      "price": 361980.0,
+      "price": 428986.0,
       "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "AV",
+      "departure_date": "2026-12-20",
+      "airline": "LA",
       "transfers": 1,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/CTG1512CUC1?t=AV17973273001797347100000330CTGMDECUC_7a6f40fa50b681868090cb39ec56f3a7_8670&search_date=05122026&expected_price_uuid=01a24744-4cd2-8030-a924-1b96a626beb5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gnIdF7bJtC_nX0Kjm9PFQA&expected_price_source=share&expected_price_currency=cop&expected_price=361980",
+      "link": "https://www.aviasales.com/search/CTG2012CUC1?t=LA17977470001797803400000940CTGBOGCUC_429a295eaf2ebb8f1b1f2d06d78f8205_10025&search_date=10122026&expected_price_uuid=01a26057-1f78-8030-a81b-fef8dd9db081&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=brgUcbe66DnFGlWunDHLMg&expected_price_source=share&expected_price_currency=cop&expected_price=428986",
       "source": "aviasales"
     },
     {
       "origin": "CTG",
       "destination": "MIA",
       "scope": "international",
-      "price": 950125.0,
+      "price": 1039419.0,
       "currency": "COP",
-      "departure_date": "2026-12-20",
-      "airline": "AA",
-      "transfers": 0,
+      "departure_date": "2027-02-17",
+      "airline": "LA",
+      "transfers": 2,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/CTG2012MIA1?t=AA17977536001797764700000185CTGMIA_5d45fa4c423c5eca8919cae7f2a9a2b7_22757&search_date=05122026&expected_price_uuid=01a246aa-3841-8040-6f29-ccb488a2308a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QBv7EyUGABIdAkHcacmEOw&expected_price_source=share&expected_price_currency=cop&expected_price=950125",
-      "source": "aviasales"
-    },
-    {
-      "origin": "CTG",
-      "destination": "FLL",
-      "scope": "international",
-      "price": 1098925.0,
-      "currency": "COP",
-      "departure_date": "2026-12-20",
-      "airline": "AV",
-      "transfers": 1,
-      "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/CTG2012FLL1?t=AV17977494001797778800000490CTGMDEFLL_fc4f80eb9827abde92e153f28f7c5cb4_26321&search_date=05122026&expected_price_uuid=01a246a8-9c67-8040-633d-c1f502310bdc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D63luKLW6675jCWthNCIkA&expected_price_source=share&expected_price_currency=cop&expected_price=1098925",
+      "link": "https://www.aviasales.com/search/CTG1702MIA1?t=DM18028626001802974920001872CTGMDESDQMIA_4d69c4ae6b449aa6a6fd5b43ded5ef4a_24748&search_date=06122026&expected_price_uuid=01a24ccc-cb6f-8040-a89e-163b79b997f1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JQSPf_qB93PnEDGlxjpc7w&expected_price_source=share&expected_price_currency=cop&expected_price=1039419",
       "source": "aviasales"
     },
     {
       "origin": "CTG",
       "destination": "PTY",
       "scope": "international",
-      "price": 1148483.0,
+      "price": 1199179.0,
       "currency": "COP",
-      "departure_date": "2026-12-15",
-      "airline": "AV",
-      "transfers": 1,
+      "departure_date": "2026-12-13",
+      "airline": "CM",
+      "transfers": 0,
       "discount_pct": 0.0,
-      "link": "https://www.aviasales.com/search/CTG1512PTY1?t=AV17973186001797347700000485CTGBOGPTY_2c9ac7be909d032a7f738ac2e68ce70b_27508&search_date=05122026&expected_price_uuid=01a2489f-aac5-8031-2ca1-5ecccd5b1da7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ql9Wisl8asESukUFcB_YnA&expected_price_source=share&expected_price_currency=cop&expected_price=1148483",
+      "link": "https://www.aviasales.com/search/CTG1312PTY1?t=CM17971887001797193320000077CTGPTY_dc1914ab3b5419c698a08f4e4f005d81_28099&search_date=13122026&expected_price_uuid=01a26d37-6ec5-8030-af74-9996f3acc572&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bgym5OJLV9b8xfpzNsWzJw&expected_price_source=share&expected_price_currency=cop&expected_price=1199179",
       "source": "aviasales"
     },
     {
